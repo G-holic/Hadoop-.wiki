@@ -76,6 +76,17 @@
      broker.id=0
      # 配置三台服务zookeeper连接地址
      zookeeper.connect=master:2181,slave1:2181,slave2:2181
+     #每台都要改：1.master:9092	2.slave1:9092	3.slave2:9092
+     # The address the socket server listens on. It will get the value returned from 
+     # java.net.InetAddress.getCanonicalHostName() if not configured.
+     #   FORMAT:
+     #     listeners = listener_name://host_name:port
+     #   EXAMPLE:
+     #     listeners = PLAINTEXT://your.host.name:9092
+     listeners=PLAINTEXT://master:9092
+     #port=9092
+     # Hostname and port the broker will advertise to producers and consumers. If not set, 
+     # it uses the value for "listeners" if configured.  Otherwise, it will use the value
      ```
 
    - **添加环境变量**
