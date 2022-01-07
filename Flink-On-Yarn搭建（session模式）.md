@@ -1,20 +1,6 @@
 ## Flink-On-Yarn-开发使用
 
-### 原理
 
-![1610591483261](Flink-day01.assets/1610591483261.png)
-
-![1610591841303](Flink-day01.assets/1610591841303.png)
-
-### 两种模式
-
-#### Session会话模式
-
-![1610592015551](Flink-day01.assets/1610592015551.png)
-
-#### Job分离模式
-
-![1610592128486](Flink-day01.assets/1610592128486.png)
 
 
 
@@ -95,7 +81,7 @@ java.lang.InterruptedException
 
 http://node1:8088/cluster
 
-![img](Flink-day01.assets/wps5.jpg) 
+
 
  
 
@@ -117,9 +103,6 @@ http://node1:8088/cluster
 
 4.通过上方的ApplicationMaster可以进入Flink的管理界面
 
-![img](Flink-day01.assets/wps6.jpg) 
-
-![img](Flink-day01.assets/wps7.jpg) 
 
   
 
@@ -129,7 +112,6 @@ yarn application -kill application_1609508087977_0005
 
 
 
-![img](Flink-day01.assets/wps8.jpg)
 
 
 
@@ -157,7 +139,7 @@ yarn application -kill application_1609508087977_0005
 
 http://node1:8088/cluster
 
-![img](Flink-day01.assets/wps9.jpg)
+
 
  
 
