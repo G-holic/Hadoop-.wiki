@@ -86,3 +86,21 @@ kafka-console-consumer.sh --bootstrap-server master:9092 --topic test2
 
 ```
 
+```
+a1.sources = r1
+a1.channels = c1
+
+#sources
+a1.sources.r1.type = spooldir
+a1.sources.r1.spoolDir = /root/data
+#sinks
+a1.channels.c1.type = org.apache.flume.channel.kafka.KafkaChannel
+a1.channels.c1.kafka.topic = test6
+a1.channels.c1.kafka.bootstrap.servers = master:9092
+a1.channels.c1.kafka.parseAsFlumeEvent = false
+
+a1.sources.r1.channels = c1
+
+```
+
+
